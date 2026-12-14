@@ -292,7 +292,7 @@ a { color: inherit; }
 
 .social-grid {
   display: grid;
-  grid-template-columns: repeat(8, 1fr);
+  grid-template-columns: repeat(7, 1fr);
   gap: 8px;
 }
 
@@ -337,7 +337,6 @@ a { color: inherit; }
 .icon-linkedin  { --tile-color: #5b9bd5; }
 .icon-medium    { --tile-color: #d6d6d6; }
 .icon-strava    { --tile-color: #fc8c50; }
-.icon-reddit    { --tile-color: #ff6b3a; }
 
 /* ========== FEATURED CARDS (shared shell) ========== */
 .featured {
